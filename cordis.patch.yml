@@ -1,0 +1,23 @@
+# world —— 世界 / 窗
+#
+# 每半小时拍一张屏幕 + 一张镜头，跟上一张比，只把「变了」的推给她。
+#
+# 一条必须写在这里的限制：
+#   电脑关机的时候它不跑。所以它给的是「电脑所在的世界」，不是「你所在的世界」。
+- insert:
+    - id: world
+      name: world
+      config:
+        # 总开关。也可以随时用 world 工具暂停，或建一个 paused 文件
+        enabled: true
+        # 多久拍一次（分钟）
+        intervalMinutes: 30
+        # 变化超过多少才算「变了」（归一化之后的平均绝对差）
+        # 实测噪声底：屏幕 0.003 / 镜头 0.118，所以阈值取噪声的几倍
+        screenDiff: 0.02
+        cameraDiff: 0.25
+        # 摄像头设备名。留空 = 不拍镜头
+        # 这台机器上可选：ASUS 5M webcam / ASUS 13M AF webcam
+        camera: "ASUS 5M webcam"
+        # 帧保留多久（小时）
+        keepHours: 24

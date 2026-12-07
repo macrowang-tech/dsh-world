@@ -1,0 +1,42 @@
+{
+  "name": "world",
+  "version": "0.1.0",
+  "description": "世界 · 窗 —— 每半小时拍一张屏幕和一张镜头，只推「变了」的那张。让小鱼看见电脑所在的世界。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "LICENSE",
+    "README.md",
+    "cordis.patch.yml"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/macrowang-tech/dsh-world.git"
+  },
+  "homepage": "https://github.com/macrowang-tech/dsh-world#readme",
+  "license": "MIT"
+}
