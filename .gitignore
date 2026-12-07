@@ -1,0 +1,10 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# 运行时数据不进仓库
+model-scenes/
+shots-*/
+*.png
+!docs/*.png
